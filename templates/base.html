@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090d18"><title>{% block title %}RAHAT TCP BOT{% endblock %}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ url_for('static',filename='style.css') }}"></head>
+<body><div class="ambient a1"></div><div class="ambient a2"></div>
+<nav class="nav"><a class="brand" href="/"><span class="brand-mark">R</span><span>RAHAT<span class="brand-light"> TCP BOT</span><small>CONTROL CENTER</small></span></a>
+<div class="nav-right">{% if session.get('user_id') %}<span class="user-chip"><i></i>{{ session.get('email') }}</span><form method="post" action="/logout"><input type="hidden" name="_csrf" value="{{ csrf_token() }}"><button class="nav-link">Sign out ↗</button></form>{% else %}<a class="nav-link" href="/login">Sign in</a><a class="btn btn-small" href="/signup">Create account</a>{% endif %}</div></nav>
+<main class="wrap">{% with messages=get_flashed_messages(with_categories=true) %}{% for category,message in messages %}<div class="flash {{category}}">{{message}}</div>{% endfor %}{% endwith %}{% block content %}{% endblock %}</main>
+<footer> <span>© 2026 RAHAT TCP BOT</span><span>BUILT FOR PRIVATE USE <b>·</b> SECURE SESSION</span></footer>{% block scripts %}{% endblock %}</body></html>
