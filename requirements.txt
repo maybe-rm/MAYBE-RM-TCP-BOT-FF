@@ -1,0 +1,10 @@
+Flask==3.1.1
+gunicorn==23.0.0
+aiohttp==3.12.13
+httpx==0.28.1
+pycryptodome==3.23.0
+google-play-scraper==1.2.7
+protobuf-decoder==0.4.0
+protobuf>=4.25,<6
+urllib3==2.5.0
+cfonts==1.5.2
