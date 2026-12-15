@@ -8,3 +8,4 @@ protobuf-decoder==0.4.0
 protobuf>=4.25,<6
 urllib3==2.5.0
 cfonts==1.5.2
+requests
